@@ -1,0 +1,9 @@
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.xml
+*.xlsx
+*.csv
+outputs/
